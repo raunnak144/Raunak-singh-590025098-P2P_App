@@ -26,4 +26,3 @@ The assignment requires five issues actually encountered, their causes, attempte
 
 ## GitHub submission
 Fork https://github.com/Yogeshrathia07/P2P_App, add three collaborators, and place these files inside submissions/<group-name>/. Each member should implement or test and commit genuine contributions. Enable Pages from main / root. Open a pull request to the original repository main branch with group name, project name, members, SAP IDs and live link. The stated deadline is 24 November; confirm whether late submission is accepted.
-
